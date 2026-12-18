@@ -13,20 +13,20 @@
   },
   "dependencies": {
     "@astrojs/prism": "^4.1.2",
-    "@astrojs/sitemap": "^3.7.6",
-    "@portabletext/toolkit": "^6.0.0",
-    "@portabletext/types": "^4.0.2",
-    "@sanity/astro": "^4.1.0",
-    "@sanity/client": "^8.17.0",
-    "@sanity/vision": "^6.24.0",
-    "astro": "^7.4.13",
+    "@astrojs/sitemap": "^3.7.8",
+    "@portabletext/toolkit": "^6.1.1",
+    "@portabletext/types": "^4.0.3",
+    "@sanity/astro": "^4.1.2",
+    "@sanity/client": "^8.18.0",
+    "@sanity/vision": "^7.1.0",
+    "astro": "^7.5.2",
     "astro-portabletext": "^1.0.1",
     "dotenv": "^18.0.10",
-    "sanity": "^6.24.0"
+    "sanity": "^7.1.0"
   },
   "devDependencies": {
-    "@vitest/coverage-istanbul": "^5.1.1",
-    "vitest": "^5.1.1"
+    "@vitest/coverage-istanbul": "^5.1.2",
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "js-yaml": "3.15.2",
